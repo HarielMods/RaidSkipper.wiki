@@ -18,3 +18,6 @@ To show skips by expansion
 /rs legion
 /rs bfa
 ```
+
+Example screenshot
+![](https://github.com/HarielMods/RaidSkipper/raw/master/screenshot1.png)
