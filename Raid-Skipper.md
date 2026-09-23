@@ -1,22 +1,52 @@
-Welcome to the RaidSkipper wiki!
+# Raid Skip Tracker
 
-Raid Skipper is designed for players who enjoy old content. Running the commands will show in chat which quests the player has complete to allow them to skip content in raids. 
+Show which quests or achievements have been completed that allow the player to skip content in raids. If you run legacy raids for mounts and xmog this addon is for you!
 
-This [wowhead guide](https://www.wowhead.com/guides/raid-quests-to-skip-bosses) was used as a starting point and reference. 
+This guide was used as reference: [Wowhead: Skipping quests in raids](https://www.wowhead.com/guides/raid-quests-to-skip-bosses)
 
-### Commands:
+When this addon started, each character had to track their own raid skips. Raid skips are now account wide. 
 
-To show all skips available
-```
-/raidskipper
-/rs
-```
+## Slash Commands
 
-To show skips by expansion
-```
-/rs wod
-/rs legion
-/rs bfa
-```
+* /raidskip
+* /rst
 
-![Example screenshot](https://github.com/HarielMods/RaidSkipper/raw/master/screenshot1.png)
+## Raids Currently Supported
+
+### Midnight
+  * The Venomous Abyss
+  * The Voidespire
+
+#### The War Within
+  * Liberation of Undermine
+  * Nerub-ar Palace
+
+#### Dragonflight
+  * Amirdrassil, the Dream's Hope
+  * Aberrus, the Shadowed Crucible
+  * Vault of the Incarnates
+
+#### Shadowland
+  * Sepulcher of the First Ones
+  * Sanctum of Domination
+  * Castle Nathria
+
+#### Battle for Azeroth
+  * Ny'alotha, the Waking City
+  * Battle of Dazor'alor
+
+#### Legion
+  * Antorus, The Burning Throne Upper
+  * Antorus, The Burning Throne Lower
+  * Tomb of Sageras
+  * The Nighthold
+  * The Emerald Nightmare
+
+#### Warlords of Draenor
+  * Hellfire Citadel Upper
+  * Hellfire Citadel Lower
+  * Blackrock Foundary
+
+### Mists of Pandaria
+  * Siege of Orgrimmar
+
